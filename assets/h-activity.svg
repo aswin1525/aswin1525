@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="04 Activity"><style>.sans{font-family:'Segoe UI','Inter',-apple-system,'Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+@keyframes grow{from{transform:scaleX(0)}}.ln{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.6,0,.2,1) .2s both}
+@keyframes spin{to{transform:rotate(360deg)}}.sp{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite}</style>
+<defs><linearGradient id="ink" x1="0" x2="1"><stop offset="0" stop-color="#7F5AF0"/><stop offset=".6" stop-color="#2CB67D"/><stop offset="1" stop-color="#2CB67D" stop-opacity="0"/></linearGradient></defs>
+<path class="sp" d="M14 26 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#A78BFA"/>
+<text x="44" y="52" class="mono" font-size="16" font-weight="700" fill="#A78BFA" letter-spacing="2">04</text>
+<text x="80" y="54" class="sans" font-size="30" font-weight="800" fill="#8B5CF6">Activity</text>
+<text x="80" y="76" class="mono" font-size="13" fill="#8F89BA">// the receipts</text>
+<rect class="ln" x="246" y="44" width="954" height="2" rx="1" fill="url(#ink)"/>
+</svg>

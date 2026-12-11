@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Thanks for scrolling. Let's make something.">
+<style>.sans{font-family:'Segoe UI','Inter',-apple-system,'Helvetica Neue',Arial,sans-serif}
+@keyframes w1{50%{transform:translateX(-60px)}}@keyframes w2{50%{transform:translateX(60px)}}.w1{animation:w1 9s ease-in-out infinite}.w2{animation:w2 12s ease-in-out infinite}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7F5AF0"/><stop offset="1" stop-color="#2CB67D"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="200" rx="22"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="200" fill="#0C0A18"/>
+<path class="w2" d="M-100 140 C 150 100, 350 180, 600 140 S 1050 100, 1300 140 V 220 H -100Z" fill="url(#g)" opacity=".35"/>
+<path class="w1" d="M-100 160 C 200 120, 400 200, 650 160 S 1100 130, 1300 165 V 220 H -100Z" fill="url(#g)" opacity=".8"/>
+<text x="600" y="78" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="#F2F1F8">Thanks for scrolling <tspan fill="#2CB67D">✦</tspan></text>
+<text x="600" y="108" text-anchor="middle" class="sans" font-size="16" fill="#A9A6C3">Got an idea that needs both a designer and a developer? Let's make something.</text>
+</g></svg>
