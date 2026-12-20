@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://aswin1525.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/aswin1525?tab=repositories"><img src="https://img.shields.io/badge/All_projects-2CB67D?style=for-the-badge&logo=github&logoColor=white" alt="All projects" /></a>
-  <!-- Add more here: LinkedIn, email, Dribbble, Behance … -->
+  <!-- Add more here: LinkedIn, email, Dribbble, Behance -->
 </p>
 
 <br/>
